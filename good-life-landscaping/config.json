@@ -1,0 +1,189 @@
+{
+ "svc_h2": [
+  "What",
+  "we do"
+ ],
+ "hours": [
+  [
+   "[Days you work]",
+   "[Your hours]"
+  ]
+ ],
+ "hide_work": true,
+ "hide_reviews": false,
+ "dark": "#14261B",
+ "accent": "#2E8B57",
+ "hero_em": "#9FE0A8",
+ "cta": "Call Good Life",
+ "wrap": "gll",
+ "name": "Good Life Landscaping LLC",
+ "short": "Good Life",
+ "logo1": "Good Life",
+ "logo2": "Landscaping LLC",
+ "title": "Good Life Landscaping | Vernon, NJ",
+ "phone": "(845) 820-1478",
+ "email": "goodlifelandscapingllc@gmail.com",
+ "area_short": "Vernon, NJ",
+ "address": "Vernon, NJ",
+ "motto": "#CallGoodLife #YouDeserveIt",
+ "h1_html": "Lawn and landscaping <em>with real value</em>",
+ "sub": "High quality lawn and landscaping services from a family small business in Vernon, NJ.",
+ "hero_photo": "hero",
+ "reviews_photo": "leaves",
+ "about_photo": "mow",
+ "facebook": "facebook.com/GoodLifeLandscaping",
+ "rating": [
+  "100%",
+  "recommend Good Life Landscaping on Facebook (5 reviews)"
+ ],
+ "reviews_url": "https://www.facebook.com/GoodLifeLandscaping/reviews",
+ "services": [
+  [
+   "Lawn Care",
+   "mow"
+  ],
+  [
+   "Landscaping",
+   "garden"
+  ],
+  [
+   "Fall Cleanups",
+   "leaves"
+  ],
+  [
+   "Mulch",
+   "mulch"
+  ]
+ ],
+ "why_h2": [
+  "Why choose",
+  "Good Life"
+ ],
+ "advantages": [
+  [
+   "user",
+   "Family small business",
+   ""
+  ],
+  [
+   "star",
+   "100% recommend us",
+   "5 reviews on Facebook"
+  ],
+  [
+   "leaf",
+   "Real value",
+   ""
+  ],
+  [
+   "pin",
+   "Based in Vernon, NJ",
+   ""
+  ],
+  [
+   "phone",
+   "Call (845) 820-1478",
+   ""
+  ],
+  [
+   "shield",
+   "[Licensed and insured? Add if true]",
+   ""
+  ]
+ ],
+ "about_h2": [
+  "About",
+  "Good Life"
+ ],
+ "about_p": [
+  "We seek to provide high quality lawn and landscaping services with real value.",
+  "We're a family small business in Vernon, NJ.",
+  "Thank you to all of you who supported our family small business this year!"
+ ],
+ "towns": [
+  "Vernon, NJ",
+  "[Your other towns]"
+ ],
+ "areas_h2": [
+  "Proudly serving",
+  "Vernon, NJ"
+ ],
+ "footer_motto": "You deserve it",
+ "svc_sub": "Lawn and landscaping in Vernon, NJ.",
+ "service_notes": {
+  "Lawn Care": [
+   "High quality lawn care with real value."
+  ],
+  "Landscaping": [
+   "Landscaping services."
+  ],
+  "Fall Cleanups": [
+   "Fall cleanups, right through the final cleanup of the season."
+  ],
+  "Mulch": [
+   "Fresh mulch brings instant curb appeal, including premium cedar mulch."
+  ]
+ },
+ "quote": true,
+ "map_q": "Vernon NJ",
+ "map_z": 11,
+ "season": "<b>#CallGoodLife</b> &middot; Call (845) 820-1478",
+ "trust": [
+  "100% recommend on Facebook (5 reviews)",
+  "Family small business",
+  "Real value",
+  "Vernon local"
+ ],
+ "rating_card": [
+  "100%",
+  "of Facebook reviewers recommend Good Life (5 reviews)"
+ ],
+ "steps": [
+  [
+   "Call or email",
+   "(845) 820-1478."
+  ],
+  [
+   "Pick your service",
+   "Lawn care, landscaping, cleanups or mulch."
+  ],
+  [
+   "#YouDeserveIt",
+   "High quality lawn and landscaping services with real value."
+  ]
+ ],
+ "spotlight": [
+  [
+   "Fall",
+   "Final cleanups",
+   "Our final cleanup of the 2026 season.",
+   "leaves"
+  ],
+  [
+   "Mulch",
+   "Premium cedar mulch",
+   "Premium cedar mulch from Wingle Supply.",
+   "mulch"
+  ],
+  [
+   "Curb appeal",
+   "Instant",
+   "Fresh mulch brings instant curb appeal.",
+   "garden"
+  ]
+ ],
+ "faq": [
+  [
+   "Who are you?",
+   "A family small business in Vernon, NJ."
+  ],
+  [
+   "What mulch do you use?",
+   "Including premium cedar mulch."
+  ],
+  [
+   "How do I reach you?",
+   "Call (845) 820-1478 or email goodlifelandscapingllc@gmail.com."
+  ]
+ ]
+}

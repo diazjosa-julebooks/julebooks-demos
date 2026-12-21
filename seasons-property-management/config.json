@@ -1,0 +1,203 @@
+{
+ "svc_h2": [
+  "What",
+  "we do"
+ ],
+ "hours": [
+  [
+   "[Days you work]",
+   "[Your hours]"
+  ]
+ ],
+ "hide_work": true,
+ "hide_reviews": true,
+ "dark": "#0F1E3A",
+ "accent": "#C9A227",
+ "hero_em": "#E8C547",
+ "cta": "Contact us",
+ "wrap": "spm",
+ "name": "Seasons Property Management",
+ "short": "Seasons",
+ "logo1": "Seasons",
+ "logo2": "Property Management",
+ "title": "Seasons Property Management | Kearny, NJ",
+ "phone": "[Your phone number]",
+ "email": "seasonsproperty72@gmail.com",
+ "area_short": "Kearny, NJ",
+ "address": "Kearny, NJ 07032",
+ "motto": "Quality custom work",
+ "h1_html": "Landscape and construction. <em>Quality custom work.</em>",
+ "sub": "Patios, paver walkways, pergolas, fire pits and dog runs in Kearny and across New Jersey.",
+ "hero_photo": "stone",
+ "reviews_photo": "ms_fire",
+ "about_photo": "garden",
+ "facebook": "facebook.com/seasonscapa",
+ "instagram": "seasonspropertymanagement",
+ "services": [
+  [
+   "Paver Patios & Walkways",
+   "stone"
+  ],
+  [
+   "Pergolas",
+   "yard"
+  ],
+  [
+   "Fire Pits",
+   "ms_fire"
+  ],
+  [
+   "Dog Runs",
+   "ms_steps"
+  ],
+  [
+   "Landscaping",
+   "garden"
+  ],
+  [
+   "Commercial Properties",
+   "mow"
+  ],
+  [
+   "Cultured Stone",
+   "ms_veneer"
+  ]
+ ],
+ "why_h2": [
+  "Why choose",
+  "Seasons"
+ ],
+ "advantages": [
+  [
+   "star",
+   "Quality custom work",
+   ""
+  ],
+  [
+   "pin",
+   "Based in Kearny, NJ",
+   "Serving New Jersey"
+  ],
+  [
+   "mail",
+   "Email us",
+   "seasonsproperty72@gmail.com"
+  ],
+  [
+   "phone",
+   "[Your phone number]",
+   ""
+  ],
+  [
+   "shield",
+   "[Licensed and insured? Add if true]",
+   ""
+  ],
+  [
+   "user",
+   "[Years in business]",
+   ""
+  ]
+ ],
+ "about_h2": [
+  "About",
+  "Seasons"
+ ],
+ "about_p": [
+  "Seasons Property Management does landscape and construction, with quality custom work.",
+  "We're based in Kearny and serve New Jersey.",
+  "[A sentence about how you work and what customers can expect]"
+ ],
+ "towns": [
+  "Kearny, NJ",
+  "[Your other towns]"
+ ],
+ "areas_h2": [
+  "Proudly serving",
+  "New Jersey"
+ ],
+ "footer_motto": "Landscape and construction",
+ "svc_sub": "Landscape and construction in Kearny, NJ.",
+ "service_notes": {
+  "Paver Patios & Walkways": [
+   "Paver patios and walkways."
+  ],
+  "Pergolas": [
+   "A pergola does not feel small because the patio is small. It feels small because the frame is low."
+  ],
+  "Fire Pits": [
+   "A fire pit is the only thing on your property that is supposed to make fire. Everything around it has to be planned that way."
+  ],
+  "Dog Runs": [
+   "A dog run is not a patch of gravel in the corner of the yard."
+  ],
+  "Landscaping": [
+   "Landscaping."
+  ],
+  "Commercial Properties": [
+   "Commercial property care, from parking islands to bin corners."
+  ],
+  "Cultured Stone": [
+   "Cultured stone wainscot."
+  ]
+ },
+ "accent_text": "#0F1E3A",
+ "quote": true,
+ "map_q": "Kearny NJ",
+ "map_z": 12,
+ "season": "<b>Residential &amp; commercial</b> &middot; Email seasonsproperty72@gmail.com",
+ "trust": [
+  "Quality custom work",
+  "Landscape & construction",
+  "Residential & commercial",
+  "Kearny based"
+ ],
+ "steps": [
+  [
+   "Email",
+   "seasonsproperty72@gmail.com."
+  ],
+  [
+   "Plan it right",
+   "Patios, pergolas, fire pits, dog runs or commercial upkeep."
+  ],
+  [
+   "Quality custom work",
+   "Built the way it should be."
+  ]
+ ],
+ "spotlight": [
+  [
+   "Fire pits",
+   "Fire pits",
+   "Fire pits, plus tips on planning around them.",
+   "ms_fire"
+  ],
+  [
+   "Commercial",
+   "Parking islands",
+   "Tips for commercial properties, from parking islands to bin corners.",
+   "mow"
+  ],
+  [
+   "Stone",
+   "Cultured stone wainscot",
+   "Cultured stone wainscot work.",
+   "ms_veneer"
+  ]
+ ],
+ "faq": [
+  [
+   "Do you work on commercial properties?",
+   "Yes, including parking islands and bin corners."
+  ],
+  [
+   "Do you build pergolas and fire pits?",
+   "Yes, along with paver patios, walkways and dog runs."
+  ],
+  [
+   "Where are you based?",
+   "Kearny, NJ."
+  ]
+ ]
+}

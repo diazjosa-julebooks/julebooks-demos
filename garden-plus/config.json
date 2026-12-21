@@ -1,0 +1,197 @@
+{
+ "svc_h2": [
+  "What",
+  "we do"
+ ],
+ "hours": [
+  [
+   "[Days you work]",
+   "[Your hours]"
+  ]
+ ],
+ "hide_work": true,
+ "hide_reviews": false,
+ "dark": "#1A2A1E",
+ "accent": "#3A8E3A",
+ "hero_em": "#B4E28A",
+ "cta": "Contact us",
+ "wrap": "gpl",
+ "name": "Garden Plus Home Improvement & Property Services",
+ "short": "Garden Plus",
+ "logo1": "Garden Plus",
+ "logo2": "Home Improvement & Property Services",
+ "title": "Garden Plus | Passaic, Essex & Bergen County, NJ",
+ "phone": "(321) 830-9661",
+ "email": "gardenpluslandscaping72@gmail.com",
+ "area_short": "Passaic, Essex & Bergen",
+ "address": "Serving Passaic, Essex and Bergen counties, NJ",
+ "motto": "Elevate your curb appeal",
+ "h1_html": "Elevate your curb appeal <em>with Garden Plus!</em>",
+ "sub": "Backyard transformations, pavers, sod and outdoor lighting in Passaic, Essex and Bergen counties.",
+ "hero_photo": "stone",
+ "reviews_photo": "lawn",
+ "about_photo": "ms_fire",
+ "facebook": "facebook.com/p/Garden-plus-property-management-and-home-improvement-services-100083195083696",
+ "rating": [
+  "100%",
+  "recommend Garden Plus on Facebook (5 reviews)"
+ ],
+ "reviews_url": "https://www.facebook.com/p/Garden-plus-property-management-and-home-improvement-services-100083195083696/reviews",
+ "services": [
+  [
+   "Backyard Transformations",
+   "stone"
+  ],
+  [
+   "Pavers",
+   "ms_steps"
+  ],
+  [
+   "Sod",
+   "lawn"
+  ],
+  [
+   "Fire Pits",
+   "ms_fire"
+  ],
+  [
+   "Property Services",
+   "mow"
+  ]
+ ],
+ "why_h2": [
+  "Why choose",
+  "Garden Plus"
+ ],
+ "advantages": [
+  [
+   "star",
+   "100% recommend us",
+   "5 reviews on Facebook"
+  ],
+  [
+   "pin",
+   "3 counties",
+   "Passaic, Essex and Bergen"
+  ],
+  [
+   "phone",
+   "Call (321) 830-9661",
+   ""
+  ],
+  [
+   "mail",
+   "Email us",
+   "gardenpluslandscaping72@gmail.com"
+  ],
+  [
+   "shield",
+   "[Licensed and insured? Add if true]",
+   ""
+  ],
+  [
+   "user",
+   "[Years in business]",
+   ""
+  ]
+ ],
+ "about_h2": [
+  "About",
+  "Garden Plus"
+ ],
+ "about_p": [
+  "Garden Plus Home Improvement & Property Services serves Passaic, Essex and Bergen counties.",
+  "We recently finished a gorgeous backyard transformation, and there is no other comment other than perfection.",
+  "Elevate your curb appeal with Garden Plus!"
+ ],
+ "towns": [
+  "Passaic County, NJ",
+  "Essex County, NJ",
+  "Bergen County, NJ"
+ ],
+ "areas_h2": [
+  "Proudly serving",
+  "North Jersey"
+ ],
+ "footer_motto": "Elevate your curb appeal",
+ "svc_sub": "Home improvement and property services in Passaic, Essex and Bergen counties.",
+ "service_notes": {
+  "Backyard Transformations": [
+   "Full backyard transformations with pavers and lighting."
+  ],
+  "Sod": [
+   "Sod installation."
+  ],
+  "Fire Pits": [
+   "Fire pit areas."
+  ],
+  "Property Services": [
+   "Property services."
+  ],
+  "Pavers": [
+   "Paver patios and walkways for backyard transformations."
+  ]
+ },
+ "quote": true,
+ "map_q": "Passaic County NJ",
+ "map_z": 10,
+ "season": "<b>Elevate your curb appeal</b> &middot; Call Johnny at (321) 830-9661",
+ "trust": [
+  "100% recommend on Facebook (5 reviews)",
+  "Backyard transformations",
+  "Sod & fire pits",
+  "Passaic, Essex & Bergen"
+ ],
+ "rating_card": [
+  "100%",
+  "of Facebook reviewers recommend Garden Plus (5 reviews)"
+ ],
+ "steps": [
+  [
+   "Call Johnny",
+   "(321) 830-9661."
+  ],
+  [
+   "Plan your backyard",
+   "Pavers, sod, fire pits or property services."
+  ],
+  [
+   "Curb appeal",
+   "Elevated."
+  ]
+ ],
+ "spotlight": [
+  [
+   "Backyard",
+   "A full transformation",
+   "A backyard transformation with pavers, a fire pit, sod and lighting.",
+   "stone"
+  ],
+  [
+   "Evenings",
+   "Fire pit",
+   "A fire pit area for the backyard.",
+   "ms_fire"
+  ],
+  [
+   "Lawn",
+   "Fresh sod",
+   "Fresh sod as part of a backyard transformation.",
+   "lawn"
+  ]
+ ],
+ "faq": [
+  [
+   "What areas do you serve?",
+   "Passaic, Essex and Bergen counties."
+  ],
+  [
+   "Do you install sod?",
+   "Yes."
+  ],
+  [
+   "Who do I call?",
+   "Johnny, at (321) 830-9661."
+  ]
+ ]
+}

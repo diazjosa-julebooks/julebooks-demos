@@ -1,0 +1,200 @@
+{
+ "svc_h2": [
+  "What",
+  "we do"
+ ],
+ "hours": [
+  [
+   "[Days you work]",
+   "[Your hours]"
+  ]
+ ],
+ "hide_work": true,
+ "hide_reviews": false,
+ "dark": "#12261A",
+ "accent": "#1F8A4C",
+ "hero_em": "#9BE3A7",
+ "cta": "Book now",
+ "wrap": "shl",
+ "name": "Shelly's Organic Home Cleaning",
+ "short": "Shelly's",
+ "logo1": "Shelly's",
+ "logo2": "Organic Home Cleaning",
+ "title": "Shelly's Organic Home Cleaning | Newark, NJ",
+ "phone": "(862) 704-8724",
+ "email": "shellysgreenclean@gmail.com",
+ "area_short": "Newark, NJ",
+ "address": "94 Tremont Ave, Newark, NJ 07106",
+ "motto": "Organic residential & commercial cleaners",
+ "h1_html": "Organic home cleaning <em>in Newark</em>",
+ "sub": "Residential and commercial cleaning. Currently accepting new clients.",
+ "hero_photo": "cl_hero",
+ "reviews_photo": "cl_room",
+ "about_photo": "cl_kitchen",
+ "facebook": "facebook.com/shellysgreenclean",
+ "rating": [
+  "98%",
+  "recommend Shelly's Organic Home Cleaning on Facebook (28 reviews)"
+ ],
+ "reviews_url": "https://www.facebook.com/shellysgreenclean/reviews",
+ "services": [
+  [
+   "Residential Cleaning",
+   "cl_home"
+  ],
+  [
+   "Commercial Cleaning",
+   "cl_room"
+  ],
+  [
+   "Move-Out Deep Clean",
+   "cl_hero"
+  ],
+  [
+   "Stove, Oven & Fridge Cleaning",
+   "cl_kitchen"
+  ],
+  [
+   "Bathroom Cleaning",
+   "cl_bath"
+  ]
+ ],
+ "why_h2": [
+  "Why choose",
+  "Shelly's"
+ ],
+ "advantages": [
+  [
+   "star",
+   "98% recommend us",
+   "28 reviews on Facebook"
+  ],
+  [
+   "leaf",
+   "Organic cleaning",
+   ""
+  ],
+  [
+   "pin",
+   "94 Tremont Ave, Newark",
+   ""
+  ],
+  [
+   "phone",
+   "Call (862) 704-8724",
+   ""
+  ],
+  [
+   "shield",
+   "[Licensed and insured? Add if true]",
+   ""
+  ],
+  [
+   "user",
+   "[Years in business]",
+   ""
+  ]
+ ],
+ "about_h2": [
+  "About",
+  "Shelly's"
+ ],
+ "about_p": [
+  "Shelly's Green Cleaning Services was inspired by my late mother, Yvonne Leone Morian Ifill, who passed away on October 12th, 2015.",
+  "We offer organic residential and commercial cleaning from Tremont Ave in Newark.",
+  "Thank you to all of our current and past clients. Your support means so much to my team and me."
+ ],
+ "towns": [
+  "Newark, NJ",
+  "[Your other towns]"
+ ],
+ "areas_h2": [
+  "Proudly serving",
+  "Newark, NJ"
+ ],
+ "footer_motto": "Organic residential & commercial cleaners",
+ "svc_sub": "Organic home cleaning in Newark, NJ.",
+ "service_notes": {
+  "Residential Cleaning": [
+   "Organic residential cleaning."
+  ],
+  "Commercial Cleaning": [
+   "Commercial cleaning."
+  ],
+  "Kitchen Cleaning": [
+   "Kitchen cleaning."
+  ],
+  "Bathroom Cleaning": [
+   "Bathroom cleaning."
+  ],
+  "Move-Out Deep Clean": [
+   "Move out deep cleans, before and after."
+  ],
+  "Stove, Oven & Fridge Cleaning": [
+   "Stove, oven and fridge cleaning, before and after."
+  ]
+ },
+ "sms": true,
+ "quote": true,
+ "map_q": "Newark NJ",
+ "map_z": 12,
+ "season": "<b>Now booking holiday cleanings</b> &middot; Reach out early for your preferred date. Call (862) 704-8724",
+ "trust": [
+  "98% recommend on Facebook (28 reviews)",
+  "Organic cleaning",
+  "Residential & commercial",
+  "Holiday bookings open"
+ ],
+ "rating_card": [
+  "98%",
+  "of Facebook reviewers recommend Shelly's (28 reviews)"
+ ],
+ "steps": [
+  [
+   "Call, text or book",
+   "(862) 704-8724."
+  ],
+  [
+   "Pick your clean",
+   "Home, office, move-out or appliances."
+  ],
+  [
+   "Spotless, the organic way",
+   "Residential and commercial."
+  ]
+ ],
+ "spotlight": [
+  [
+   "Move out",
+   "A deep clean",
+   "After a move out deep clean.",
+   "cl_hero"
+  ],
+  [
+   "Kitchen",
+   "Stove, oven & fridge",
+   "Before and after work on a stove, oven and fridge.",
+   "cl_kitchen"
+  ],
+  [
+   "Holidays",
+   "Holiday cleanings",
+   "Now booking Thanksgiving and Christmas holiday cleanings.",
+   "cl_home"
+  ]
+ ],
+ "faq": [
+  [
+   "Is your cleaning organic?",
+   "Yes. We're organic residential and commercial cleaners."
+  ],
+  [
+   "Do you do move-out cleans?",
+   "Yes, move out deep cleans."
+  ],
+  [
+   "Are you booking for the holidays?",
+   "Yes. Reach out early for your preferred date."
+  ]
+ ]
+}

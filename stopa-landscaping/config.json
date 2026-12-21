@@ -1,0 +1,188 @@
+{
+ "svc_h2": [
+  "What",
+  "we do"
+ ],
+ "hours": [
+  [
+   "[Days you work]",
+   "[Your hours]"
+  ]
+ ],
+ "hide_work": true,
+ "hide_reviews": true,
+ "dark": "#1C2B1D",
+ "accent": "#3B7D2F",
+ "hero_em": "#F2C94C",
+ "cta": "Contact us",
+ "wrap": "stp",
+ "name": "Stopa Landscaping and Maintenance LLC",
+ "short": "Stopa",
+ "logo1": "Stopa",
+ "logo2": "Landscaping & Maintenance",
+ "title": "Stopa Landscaping and Maintenance | Rockaway, NJ",
+ "phone": "(862) 397-4223",
+ "email": "jstopalandscaping@gmail.com",
+ "area_short": "Rockaway, NJ",
+ "address": "Rockaway, NJ 07866",
+ "motto": "Adding beauty and value to your home",
+ "h1_html": "Adding beauty and value <em>to your home</em>",
+ "sub": "Landscaping and maintenance serving Morris and Sussex counties.",
+ "hero_photo": "hero2",
+ "reviews_photo": "stone",
+ "about_photo": "flowers",
+ "facebook": "facebook.com/p/Stopa-Landscaping-and-Maintenance-LLC-61578818452353",
+ "services": [
+  [
+   "Landscape Maintenance",
+   "mow"
+  ],
+  [
+   "Planting",
+   "flowers"
+  ],
+  [
+   "Privacy Planting",
+   "hedge"
+  ],
+  [
+   "Sidewalks",
+   "stone"
+  ],
+  [
+   "Foundation Prep & Excavation",
+   "yard"
+  ]
+ ],
+ "why_h2": [
+  "Why choose",
+  "Stopa"
+ ],
+ "advantages": [
+  [
+   "pin",
+   "Based in Rockaway",
+   "Serving Morris and Sussex"
+  ],
+  [
+   "star",
+   "Adding beauty and value",
+   ""
+  ],
+  [
+   "phone",
+   "Call (862) 397-4223",
+   ""
+  ],
+  [
+   "mail",
+   "Email us",
+   "jstopalandscaping@gmail.com"
+  ],
+  [
+   "shield",
+   "[Licensed and insured? Add if true]",
+   ""
+  ],
+  [
+   "user",
+   "[Years in business]",
+   ""
+  ]
+ ],
+ "about_h2": [
+  "About",
+  "Stopa"
+ ],
+ "about_p": [
+  "Stopa Landscaping and Maintenance LLC is based in Rockaway, serving Morris and Sussex counties.",
+  "Recent projects include large plantings, a new sidewalk, foundation prep and install, excavation for a garage foundation, and privacy planting.",
+  "Adding beauty and value to your home."
+ ],
+ "towns": [
+  "Rockaway, NJ",
+  "Morris County, NJ",
+  "Sussex County, NJ"
+ ],
+ "areas_h2": [
+  "Proudly serving",
+  "Morris & Sussex"
+ ],
+ "footer_motto": "Adding beauty and value to your home",
+ "svc_sub": "Landscaping and maintenance in Morris and Sussex counties.",
+ "service_notes": {
+  "Landscape Maintenance": [
+   "Landscape maintenance."
+  ],
+  "Planting": [
+   "Large planting projects."
+  ],
+  "Privacy Planting": [
+   "Privacy planting."
+  ],
+  "Sidewalks": [
+   "New sidewalks."
+  ],
+  "Foundation Prep & Excavation": [
+   "Small foundation prep and install, and excavation for garage foundations."
+  ]
+ },
+ "quote": true,
+ "map_q": "Rockaway NJ",
+ "map_z": 10,
+ "season": "<b>Adding beauty and value to your home</b> &middot; Call (862) 397-4223",
+ "trust": [
+  "Morris & Sussex counties",
+  "Privacy planting",
+  "Sidewalks & foundations",
+  "Rockaway, Morris County"
+ ],
+ "steps": [
+  [
+   "Call",
+   "(862) 397-4223."
+  ],
+  [
+   "Plan the project",
+   "Planting, privacy planting, sidewalks or excavation."
+  ],
+  [
+   "Beauty and value",
+   "Added to your home."
+  ]
+ ],
+ "spotlight": [
+  [
+   "Flanders",
+   "A privacy border",
+   "Green giant arborvitaes to create a border between properties.",
+   "hedge"
+  ],
+  [
+   "New construction",
+   "Planting, then sprinklers",
+   "New construction planting. Sprinklers go in next, then mulch.",
+   "flowers"
+  ],
+  [
+   "Hardscape",
+   "A new sidewalk",
+   "A new sidewalk, foundation prep and install.",
+   "stone"
+  ]
+ ],
+ "faq": [
+  [
+   "What areas do you serve?",
+   "Morris and Sussex counties, based in Rockaway."
+  ],
+  [
+   "Can you make a privacy border?",
+   "Yes, like the green giant arborvitae border we planted in Flanders."
+  ],
+  [
+   "Do you do excavation?",
+   "Yes, including foundation prep and excavation."
+  ]
+ ]
+}
