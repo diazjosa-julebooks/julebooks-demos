@@ -111,14 +111,58 @@ footer .fm{margin-top:8px;color:#9FE0A8;font-weight:700;letter-spacing:.12em;tex
 @media (min-width:900px){.callbar{display:none}body{padding-bottom:0}}
 @media (max-width:900px){nav.links{display:none}}
 @media (max-width:760px){.tb-hide{display:none}.topbar .wrap{justify-content:center}header.hd .wrap{min-height:68px}.logo b{font-size:19px}.logo span{font-size:9px}.h-call{font-size:14px;padding:10px 14px}.hero .wrap{padding:56px 18px 64px}.hero h1{font-size:34px}.sub{font-size:17px}.motto{font-size:12px}h2{font-size:29px}section{padding:60px 0}.band h2{font-size:26px}.photo img{height:280px}.reviews .big{font-size:54px}.card img{height:190px}}
+:root{--a:#2E8B57;--d:#14261B;--hl:#9FE0A8}
+.season{background:var(--d);color:#fff;text-align:center;font:700 14px/1.4 Inter,sans-serif;padding:10px 16px;letter-spacing:.02em}
+.season b{color:var(--hl)}
+.trust{background:#fff;border-bottom:1px solid #E7E9EC}
+.trust .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;padding:18px 20px}
+.trust span{display:flex;align-items:center;gap:8px;font:700 14px Inter,sans-serif;color:#1F2937}
+.trust span:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px color-mix(in srgb,var(--a) 22%,transparent)}
+.rcard{position:absolute;right:max(20px,calc((100vw - 1180px)/2 + 20px));bottom:48px;background:rgba(255,255,255,.96);border-radius:16px;padding:18px 22px;box-shadow:0 20px 50px rgba(0,0,0,.35);max-width:260px;animation:floaty 5s ease-in-out infinite}
+.rcard b{display:block;font:800 34px/1 Montserrat,sans-serif;color:var(--a)}
+.rcard small{display:block;margin-top:6px;color:#374151;font:600 13px/1.35 Inter,sans-serif}
+.rcard .st{color:#F5B301;letter-spacing:2px;font-size:16px}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:900px){.rcard{position:static;margin:26px 0 0;max-width:none;animation:none}}
+.hero{position:relative}
+.steps{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:34px;counter-reset:s}
+.step{background:#fff;border-radius:14px;padding:28px 24px;text-align:left;box-shadow:0 8px 28px rgba(16,24,40,.08);position:relative}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--a);color:#fff;font:800 18px Montserrat,sans-serif;margin-bottom:14px}
+.step h3{margin:0 0 8px;font:800 19px Montserrat,sans-serif}.step p{margin:0;color:#4B5563;line-height:1.6}
+.ptable{width:100%;max-width:760px;margin:30px auto 0;background:#fff;border-radius:16px;box-shadow:0 10px 34px rgba(16,24,40,.1);overflow:hidden;text-align:left}
+.prow{display:flex;justify-content:space-between;gap:16px;padding:16px 24px;border-bottom:1px solid #EEF0F3;font:600 16px Inter,sans-serif}
+.prow:last-child{border-bottom:0}.prow b{color:var(--a);font:800 17px Montserrat,sans-serif;white-space:nowrap}
+.pnote{margin-top:14px;color:#6B7280;font-size:14px}
+.spots{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:34px;text-align:left}
+.spot{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(16,24,40,.1)}
+.spot img{width:100%;height:210px;object-fit:cover;display:block}
+.sp-i{position:relative}.sp-i span{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font:600 11px Inter,sans-serif;padding:3px 8px;border-radius:99px}.spot > div:last-child{padding:22px}.spot h3{margin:0 0 8px;font:800 19px Montserrat,sans-serif}.spot p{margin:0;color:#4B5563;line-height:1.6}
+.spot .tag{display:inline-block;margin-bottom:10px;font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--a)}
+.faq{width:100%;max-width:820px;margin:30px auto 0;text-align:left}
+.faq details{background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 4px 16px rgba(16,24,40,.06);padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 0;font:700 17px Inter,sans-serif;display:flex;justify-content:space-between;gap:12px}
+.faq summary:after{content:"+";color:var(--a);font-size:24px;line-height:1}.faq details[open] summary:after{content:"\2212"}
+.faq details p{margin:0 0 20px;color:#4B5563;line-height:1.65}
+.map{width:100%;margin:30px auto 0;max-width:980px;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(16,24,40,.12)}
+.map iframe{display:block;width:100%;height:340px;border:0}
+.qz h3{margin-top:0}.qz .qs{display:none}.qz .qs.on{display:block}
+.qz .opts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.qz .opt{border:2px solid #E2E5EA;background:#fff;border-radius:999px;padding:10px 16px;font:600 15px Inter,sans-serif;cursor:pointer}
+.qz .opt.sel{border-color:var(--a);background:color-mix(in srgb,var(--a) 10%,#fff);color:#111}
+.qz .bar{height:6px;background:#EEF0F3;border-radius:99px;margin:4px 0 18px;overflow:hidden}.qz .bar i{display:block;height:100%;width:33%;background:var(--a);transition:width .3s}
+.qz .nav{display:flex;gap:10px;align-items:center}.qz .back{background:none;border:0;color:#6B7280;font:600 14px Inter;cursor:pointer}
+.qz .done{text-align:center;padding:20px 0}.qz .done b{display:block;font:800 22px Montserrat,sans-serif;margin-bottom:8px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.rcard{animation:none}}
 </style>
 <style>.svc-hero{position:relative;background:#111 center/cover no-repeat;color:#fff}.svc-hero:before{content:"";position:absolute;inset:0;background:rgba(10,14,11,.68)}
 .svc-hero .wrap{position:relative;padding:90px 20px 96px}.crumb{color:#E5E7EB;font-size:14px;text-decoration:none}.svc-list{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:12px}
 .svc-list li{font-size:18px;line-height:1.6;color:#22272B;display:flex;gap:10px}.svc-ph{border:2px dashed #CBD5E1;border-radius:8px;padding:18px;color:#64748B;font-weight:600;margin-top:22px}
 .others{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.others a{border:1px solid #DDE3D8;border-radius:999px;padding:10px 18px;font-weight:700;text-decoration:none}</style>
-</head>
+<style>/*jb-book*/.jbb{background:#FFFFFF;color:#111827;border-bottom:1px solid #E5E7EB;font-size:14px;line-height:1.35;padding:9px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;text-align:center}.jbb small{display:block;opacity:.6;font-size:11px;font-weight:500}.jbb a{background:#2E8B57;color:#FFFFFF;font-weight:800;text-decoration:none;padding:7px 14px;border-radius:999px;white-space:nowrap}.jbf{position:fixed;right:18px;bottom:18px;z-index:40;background:#2E8B57;color:#FFFFFF;font-weight:800;font-size:15px;text-decoration:none;padding:13px 20px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.28);display:flex;align-items:center;gap:8px}@media (max-width:899px){.jbf{right:12px;bottom:78px;font-size:14px;padding:11px 16px}}</style></head>
 <body>
-<div class="demo">Demo homepage prepared for Green Daniel&#x27;s Lawn Care &amp; Landscaping by JuleBooks. Not the official website.</div>
+<div class="jbb"><div><b>Like your new site?</b> I built it for Green Daniel&#x27;s Lawn Care &amp; Landscaping.<small>Demo by JuleBooks. Not the official website yet.</small></div><a href="https://calendly.com/jose-julebooks/walkthrough?hide_gdpr_banner=1&primary_color=2E8B57&email=greendaniels76%40gmail.com&a1=Website%20for%20Green%20Daniel%27s%20Lawn%20Care%20%26%20Landscaping" target="_blank" rel="noopener" onclick="return jbOpen(this)">Pick a time for a quick call &rarr;</a></div>
+<div class="season"><b>Snow removal</b> &middot; Down to the last snowflake get Plowed. Call (862) 766-2823</div>
 <div class="topbar"><div class="wrap"><div class="tb-l"><span class="tb-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Passaic County, NJ</span><a class="tb-i tb-hide" href="mailto:greendaniels76@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>greendaniels76@gmail.com</a></div><a class="tb-i" href="tel:+18627662823"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>(862) 766-2823</a></div></div>
 <header class="hd"><div class="wrap">
 <a class="logo" href="../" aria-label="Green Daniel&#x27;s Lawn Care &amp; Landscaping home"><b>Green Daniel&#x27;s</b><span>Lawn Care &amp; Landscaping</span></a>
@@ -136,7 +180,7 @@ footer .fm{margin-top:8px;color:#9FE0A8;font-weight:700;letter-spacing:.12em;tex
 <h2>About our <em>fertilization</em></h2>
 <ul class="svc-list"><li><span aria-hidden="true">&#10003;</span><span>Fertilization, plus pest and weed control.</span></li></ul>
 <div class="svc-ph">[Describe your fertilization service: what's included, how often, and what it costs]</div>
-<h3 style="margin-top:44px;font-size:20px">Other services</h3><div class="others"><a href="../spring-clean-up/">Spring Clean-up</a><a href="../landscaping/">Landscaping</a><a href="../planting/">Planting</a><a href="../bush-trimming/">Bush Trimming</a><a href="../mulch-and-rock-installation/">Mulch &amp; Rock Installation</a></div>
+<h3 style="margin-top:44px;font-size:20px">Other services</h3><div class="others"><a href="../snow-removal/">Snow Removal</a><a href="../fall-clean-up/">Fall Clean Up</a><a href="../spring-clean-up/">Spring Clean-up</a><a href="../landscaping/">Landscaping</a><a href="../planting/">Planting</a><a href="../bush-trimming/">Bush Trimming</a><a href="../mulch-and-rock-installation/">Mulch &amp; Rock Installation</a></div>
 </div></section>
 <section class="final"><div class="wrap center">
 <h2 class=lt>Are you ready to <em>work with us?</em></h2>
@@ -153,14 +197,17 @@ footer .fm{margin-top:8px;color:#9FE0A8;font-weight:700;letter-spacing:.12em;tex
 <a class="line" href="https://www.facebook.com/Greendaniel2021" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1z"></path></svg><span>Facebook</span></a>
 <div class="hrs"><b style="font-family:Montserrat,sans-serif;font-size:17px">Hours</b><div class="hr"><span>[Days you work]</span><span>[Your hours]</span></div></div>
 </div>
-<form onsubmit="return false" aria-label="Contact form (demo)">
-<h3>Book now</h3>
-<label>Name<input type="text" autocomplete="name"></label>
-<label>Phone<input type="tel" autocomplete="tel"></label>
+<form class="qz" aria-label="Free estimate request (demo)">
+<h3>Book now</h3><div class="bar"><i></i></div>
+<div class="qs on"><b>What do you need?</b><div class="opts"><button type="button" class="opt">Snow Removal</button><button type="button" class="opt">Fall Clean Up</button><button type="button" class="opt">Spring Clean-up</button><button type="button" class="opt">Landscaping</button><button type="button" class="opt">Planting</button><button type="button" class="opt">Bush Trimming</button><button type="button" class="opt">Mulch &amp; Rock Installation</button><button type="button" class="opt">Fertilization</button><button type="button" class="opt">Something else</button></div></div>
+<div class="qs"><b>Where is the property?</b><div class="opts"><button type="button" class="opt">Orange, NJ</button><button type="button" class="opt">Passaic, NJ</button><button type="button" class="opt">Clifton, NJ</button><button type="button" class="opt">Garfield, NJ</button><button type="button" class="opt">Lodi, NJ</button><button type="button" class="opt">Another town</button></div><div class="nav"><button type="button" class="back">&larr; Back</button></div></div>
+<div class="qs"><b>How can we reach you?</b>
+<label>Name<input type="text" autocomplete="name" required></label>
+<label>Phone<input type="tel" autocomplete="tel" required></label>
 <label>Email<input type="email" autocomplete="email"></label>
-<label>Message<textarea rows="4"></textarea></label>
-<button class="btn btn-acc" type="submit">Send</button>
-<span style="font-size:12px;color:#6B7280">Demo form. Messages are not sent.</span>
+<label>Anything else?<textarea rows="3"></textarea></label>
+<div class="nav"><button class="btn btn-acc" type="submit">Send request</button><button type="button" class="back">&larr; Back</button></div>
+<span style="font-size:12px;color:#6B7280">Demo form. Requests are not sent.</span></div>
 </form></div></div></section>
 <footer><div class="wrap"><div class="cols">
 <div><b>Green Daniel&#x27;s Lawn Care &amp; Landscaping</b><div class="fm">Lawn care &amp; landscaping</div></div>
@@ -168,5 +215,12 @@ footer .fm{margin-top:8px;color:#9FE0A8;font-weight:700;letter-spacing:.12em;tex
 <div><h4>Contact</h4><a href="tel:+18627662823">(862) 766-2823</a><a href="mailto:greendaniels76@gmail.com">greendaniels76@gmail.com</a><span>Serving Orange, Passaic, Clifton, Garfield and Lodi, NJ</span><a href="https://www.facebook.com/Greendaniel2021" target="_blank" rel="noopener">Facebook</a></div>
 </div><div class="credit">&copy; Green Daniel&#x27;s Lawn Care &amp; Landscaping &middot; Stock photos from Unsplash</div></div></footer>
 <div class="callbar"><a class="btn btn-acc" href="tel:+18627662823"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Call</a><a class="btn btn-acc" style="background:#14261B;color:#FFFFFF" href="#contact">Message</a></div>
-</body>
+<script>
+(function(){var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12}):null;
+document.querySelectorAll('section .wrap > *:not(.hin), .card, .adv, .step, .spot, .prow').forEach(function(el){el.classList.add('rv');io?io.observe(el):el.classList.add('in')});
+document.querySelectorAll('.qz').forEach(function(f){var st=f.querySelectorAll('.qs'),bar=f.querySelector('.bar i'),i=0;function go(n){i=n;st.forEach(function(s,k){s.classList.toggle('on',k==i)});bar.style.width=((i+1)/st.length*100)+'%'}
+f.querySelectorAll('.opt').forEach(function(o){o.addEventListener('click',function(){o.parentNode.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel')});o.classList.add('sel');setTimeout(function(){go(Math.min(i+1,st.length-1))},180)})});
+f.querySelectorAll('.back').forEach(function(b){b.addEventListener('click',function(){go(Math.max(i-1,0))})});
+f.addEventListener('submit',function(ev){ev.preventDefault();f.innerHTML='<div class="done"><b>Thanks! This is a demo.</b>On the live site, your request goes straight to the owner\'s phone and email.</div>'})})})();
+</script><a class="jbf" href="https://calendly.com/jose-julebooks/walkthrough?hide_gdpr_banner=1&primary_color=2E8B57&email=greendaniels76%40gmail.com&a1=Website%20for%20Green%20Daniel%27s%20Lawn%20Care%20%26%20Landscaping" target="_blank" rel="noopener" onclick="return jbOpen(this)">&#128197; Book a 15-min call</a><link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"><script src="https://assets.calendly.com/assets/external/widget.js" async></script><script>function jbOpen(a){if(window.Calendly){Calendly.initPopupWidget({url:a.href});return false}return true}</script></body>
 </html>
