@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Just a Clip Lawn Care | Colonie, NY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#22272B;background:#FFFFFF;padding-bottom:72px;-webkit-font-smoothing:antialiased}
+a{color:inherit} img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.demo{background:#FDE047;color:#3F3200;font-size:12px;font-weight:600;text-align:center;padding:5px 10px}
+.topbar{background:#14261B;color:#E5E7EB;font-size:14px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px;flex-wrap:wrap}
+.tb-l{display:flex;gap:24px;flex-wrap:wrap}
+.tb-i{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:#E5E7EB}
+.tb-i svg{color:#9FE0A8}
+header.hd{position:sticky;top:0;z-index:20;background:#FFFFFF;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+header.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1;color:#14261B}
+.logo b{font-family:Montserrat,sans-serif;font-weight:800;font-size:26px;letter-spacing:.01em;text-transform:uppercase;color:#14261B}
+.logo span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#2E8B57;margin-top:6px;font-weight:700}
+nav.links{display:flex;gap:28px;font-weight:600;font-size:15px}
+nav.links a{text-decoration:none;color:#22272B}
+.h-call{display:inline-flex;align-items:center;gap:8px;background:#2E8B57;color:#FFFFFF;text-decoration:none;font-weight:800;font-family:Montserrat,sans-serif;font-size:17px;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:Inter,sans-serif}
+.btn-acc{background:#2E8B57;color:#FFFFFF}
+.btn-white{background:#FFFFFF;color:#111111}
+.btn-line{border:2px solid #FFFFFF;color:#FFFFFF;background:transparent}
+.hero{position:relative;background:#111 url('https://images.unsplash.com/photo-1764969370921-7c8df49171cd?auto=format&fit=crop&w=1800&q=70') center/cover no-repeat;color:#FFFFFF}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,14,11,.86) 0%,rgba(10,14,11,.62) 55%,rgba(10,14,11,.25) 100%)}
+.hero .wrap{position:relative;padding:110px 20px 120px}
+.hin{max-width:640px;display:flex;flex-direction:column;gap:18px}
+.h-tel{display:inline-flex;align-items:center;gap:8px;color:#9FE0A8;text-decoration:none;font-weight:700;font-size:18px}
+.hero h1{margin:0;font-family:Montserrat,sans-serif;font-weight:800;font-size:52px;line-height:1.08;color:#FFFFFF}
+.hero h1 em{font-style:normal;color:#9FE0A8}
+.motto{font-family:Montserrat,sans-serif;font-size:15px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#9FE0A8;margin:0}
+.sub{font-size:19px;line-height:1.6;color:#F3F4F6;margin:0}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+section{padding:84px 0}
+.eb{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;font-family:Montserrat,sans-serif}
+h2{margin:10px 0 0;font-family:Montserrat,sans-serif;font-size:40px;font-weight:800;line-height:1.15;color:#1B1F22}
+h2 em{font-style:normal;color:#2E8B57}
+h2.lt{color:#FFFFFF} h2.lt em{color:#9FE0A8}
+.center{text-align:center;display:flex;flex-direction:column;align-items:center}
+.lead{font-size:17px;line-height:1.7;color:#3F464B;margin:14px 0 0;max-width:680px}
+.cards{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
+.card{background:#FFFFFF;border-radius:8px;overflow:hidden;box-shadow:0 16px 36px -18px rgba(0,0,0,.35);display:flex;flex-direction:column;border-bottom:5px solid #2E8B57}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-b{padding:22px 20px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;flex:1}
+.card h3{margin:0;font-family:Montserrat,sans-serif;font-size:21px;font-weight:800;color:#1B1F22}
+.ul{width:52px;height:3px;background:#2E8B57;border-radius:2px}
+.more{margin-top:auto;color:#2E8B57;font-weight:700;text-decoration:none;font-size:15px}
+.chips{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.chips li{display:flex;align-items:center;gap:8px;background:#F4F6F2;border:1px solid #E3E8DF;border-radius:999px;padding:10px 18px;font-weight:600;font-size:16px;color:#22272B}
+.band{background:#2E8B57;color:#FFFFFF;padding:56px 0}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px}
+.band small{font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:#FFFFFF;opacity:.85}
+.band h2{margin:6px 0 0;font-size:34px;color:#FFFFFF}
+.band p{margin:8px 0 0;font-size:17px;color:#FFFFFF;opacity:.92}
+.soft{background:linear-gradient(135deg,#F4F5F2 0%,#ECEEEA 50%,#F6F6F3 100%)}
+.advs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:40px;width:100%}
+.adv{background:#FFFFFF;border-radius:8px;padding:28px 24px;text-align:left;box-shadow:0 10px 30px -20px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:10px}
+.adv .ic{width:52px;height:52px;border-radius:12px;background:#2E8B57;color:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.adv h3{margin:0;font-family:Montserrat,sans-serif;font-size:19px;font-weight:800;color:#1B1F22}
+.adv p{margin:0;color:#4B5563;font-size:15px;line-height:1.6}
+.adv.ph{border:2px dashed #CBD5E1;box-shadow:none;background:#FAFBFA}
+.adv.ph .ic{background:#E2E8F0;color:#64748B} .adv.ph h3{color:#64748B}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:40px;width:100%}
+.wk{aspect-ratio:4/3;border:2px dashed #CBD5E1;border-radius:8px;background:#F1F5F9;display:flex;align-items:center;justify-content:center;color:#64748B;font-weight:600;font-size:15px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:56px;align-items:center}
+.two p{font-size:17px;line-height:1.7;color:#3F464B;margin:16px 0 0}
+.two p.ph{color:#64748B}
+.photo img{width:100%;height:440px;object-fit:cover;border-radius:8px}
+.towns{list-style:none;padding:0;margin:30px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.towns li{display:flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #DDE3D8;border-radius:999px;padding:11px 20px;font-weight:700;font-size:16px;color:#1B1F22}
+.towns li svg{color:#2E8B57} .towns li.ph{border-style:dashed;color:#64748B} .towns li.ph svg{color:#94A3B8}
+.reviews{position:relative;background:#111 url('https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=1600&q=70') center/cover;color:#FFFFFF;text-align:center}
+.reviews:before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.66)}
+.reviews .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px}
+.reviews .big{font-family:Montserrat,sans-serif;font-size:68px;font-weight:800;line-height:1;color:#FFFFFF}
+.reviews .stars{display:flex;gap:4px}
+.reviews p{margin:0;font-size:18px;color:#F3F4F6;max-width:620px}
+.rv-ph{border:2px dashed rgba(255,255,255,.5);border-radius:8px;padding:22px 26px;font-weight:600;font-size:18px;color:#FFFFFF}
+.final{background:#14261B;color:#FFFFFF;text-align:center}
+.final p{color:#D1D5DB;font-size:18px;margin:12px 0 26px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:36px;align-items:start;margin-top:30px}
+.info{display:flex;flex-direction:column;gap:18px}
+.line{display:flex;gap:12px;align-items:flex-start;font-size:17px;color:#22272B;text-decoration:none}
+.line svg{color:#2E8B57;margin-top:3px;flex:none}
+.hrs{background:#F7F7F4;border:1px solid #E5E7E1;border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:6px;max-width:380px}
+.hr{display:flex;justify-content:space-between;gap:16px;font-size:15px;color:#374151}
+form{background:#FFFFFF;border:1px solid #E5E7E1;border-bottom:5px solid #2E8B57;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:14px;box-shadow:0 16px 40px -24px rgba(0,0,0,.35)}
+form h3,.ghlform h3{margin:0;font-family:Montserrat,sans-serif;font-size:24px;font-weight:800;color:#1B1F22}
+.ghlform{background:#FFFFFF;border:1px solid #E5E7E1;border-bottom:5px solid #2E8B57;border-radius:8px;padding:28px;box-shadow:0 16px 40px -24px rgba(0,0,0,.35);min-height:200px}
+.ghlform iframe{width:100%;border:0}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#22272B}
+input,textarea{font:inherit;font-weight:400;border:1px solid #CFD3CC;border-radius:6px;padding:12px;min-height:48px;background:#FFFFFF;color:#22272B}
+footer{background:#141A16;color:#CBD2CE;padding:52px 0 32px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+footer b{font-family:Montserrat,sans-serif;font-size:22px;font-weight:800;color:#FFFFFF}
+footer h4{margin:0 0 12px;font-family:Montserrat,sans-serif;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#9FE0A8}
+footer a{color:#CBD2CE;text-decoration:none;display:block;margin:0 0 8px}
+footer .fm{margin-top:8px;color:#9FE0A8;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+.credit{font-size:12px;color:#94A3B8;margin-top:30px;border-top:1px solid #2A322C;padding-top:18px}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 12px;background:#FFFFFF;border-top:1px solid #E5E7EB;box-shadow:0 -6px 20px rgba(0,0,0,.1)}
+.callbar a{flex:1}
+@media (min-width:900px){.callbar{display:none}body{padding-bottom:0}}
+@media (max-width:900px){nav.links{display:none}}
+@media (max-width:760px){.tb-hide{display:none}.topbar .wrap{justify-content:center}header.hd .wrap{min-height:68px}.logo b{font-size:19px}.logo span{font-size:9px}.h-call{font-size:14px;padding:10px 14px}.hero .wrap{padding:56px 18px 64px}.hero h1{font-size:34px}.sub{font-size:17px}.motto{font-size:12px}h2{font-size:29px}section{padding:60px 0}.band h2{font-size:26px}.photo img{height:280px}.reviews .big{font-size:54px}.card img{height:190px}}
+:root{--a:#2E8B57;--d:#14261B;--hl:#9FE0A8}
+.season{background:var(--d);color:#fff;text-align:center;font:700 14px/1.4 Inter,sans-serif;padding:10px 16px;letter-spacing:.02em}
+.season b{color:var(--hl)}
+.trust{background:#fff;border-bottom:1px solid #E7E9EC}
+.trust .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;padding:18px 20px}
+.trust span{display:flex;align-items:center;gap:8px;font:700 14px Inter,sans-serif;color:#1F2937}
+.trust span:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px color-mix(in srgb,var(--a) 22%,transparent)}
+.rcard{position:absolute;right:max(20px,calc((100vw - 1180px)/2 + 20px));bottom:48px;background:rgba(255,255,255,.96);border-radius:16px;padding:18px 22px;box-shadow:0 20px 50px rgba(0,0,0,.35);max-width:260px;animation:floaty 5s ease-in-out infinite}
+.rcard b{display:block;font:800 34px/1 Montserrat,sans-serif;color:var(--a)}
+.rcard small{display:block;margin-top:6px;color:#374151;font:600 13px/1.35 Inter,sans-serif}
+.rcard .st{color:#F5B301;letter-spacing:2px;font-size:16px}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:900px){.rcard{position:static;margin:26px 0 0;max-width:none;animation:none}}
+.hero{position:relative}
+.steps{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:34px;counter-reset:s}
+.step{background:#fff;border-radius:14px;padding:28px 24px;text-align:left;box-shadow:0 8px 28px rgba(16,24,40,.08);position:relative}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--a);color:#fff;font:800 18px Montserrat,sans-serif;margin-bottom:14px}
+.step h3{margin:0 0 8px;font:800 19px Montserrat,sans-serif}.step p{margin:0;color:#4B5563;line-height:1.6}
+.ptable{width:100%;max-width:760px;margin:30px auto 0;background:#fff;border-radius:16px;box-shadow:0 10px 34px rgba(16,24,40,.1);overflow:hidden;text-align:left}
+.prow{display:flex;justify-content:space-between;gap:16px;padding:16px 24px;border-bottom:1px solid #EEF0F3;font:600 16px Inter,sans-serif}
+.prow:last-child{border-bottom:0}.prow b{color:var(--a);font:800 17px Montserrat,sans-serif;white-space:nowrap}
+.pnote{margin-top:14px;color:#6B7280;font-size:14px}
+.spots{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:34px;text-align:left}
+.spot{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(16,24,40,.1)}
+.spot img{width:100%;height:210px;object-fit:cover;display:block}
+.sp-i{position:relative}.sp-i span{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font:600 11px Inter,sans-serif;padding:3px 8px;border-radius:99px}.spot > div:last-child{padding:22px}.spot h3{margin:0 0 8px;font:800 19px Montserrat,sans-serif}.spot p{margin:0;color:#4B5563;line-height:1.6}
+.spot .tag{display:inline-block;margin-bottom:10px;font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--a)}
+.faq{width:100%;max-width:820px;margin:30px auto 0;text-align:left}
+.faq details{background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 4px 16px rgba(16,24,40,.06);padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 0;font:700 17px Inter,sans-serif;display:flex;justify-content:space-between;gap:12px}
+.faq summary:after{content:"+";color:var(--a);font-size:24px;line-height:1}.faq details[open] summary:after{content:"\2212"}
+.faq details p{margin:0 0 20px;color:#4B5563;line-height:1.65}
+.map{width:100%;margin:30px auto 0;max-width:980px;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(16,24,40,.12)}
+.map iframe{display:block;width:100%;height:340px;border:0}
+.qz h3{margin-top:0}.qz .qs{display:none}.qz .qs.on{display:block}
+.qz .opts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.qz .opt{border:2px solid #E2E5EA;background:#fff;border-radius:999px;padding:10px 16px;font:600 15px Inter,sans-serif;cursor:pointer}
+.qz .opt.sel{border-color:var(--a);background:color-mix(in srgb,var(--a) 10%,#fff);color:#111}
+.qz .bar{height:6px;background:#EEF0F3;border-radius:99px;margin:4px 0 18px;overflow:hidden}.qz .bar i{display:block;height:100%;width:33%;background:var(--a);transition:width .3s}
+.qz .nav{display:flex;gap:10px;align-items:center}.qz .back{background:none;border:0;color:#6B7280;font:600 14px Inter;cursor:pointer}
+.qz .done{text-align:center;padding:20px 0}.qz .done b{display:block;font:800 22px Montserrat,sans-serif;margin-bottom:8px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.rcard{animation:none}}
+</style>
+<style>/*jb-book*/.jbb{background:#FFFFFF;color:#111827;border-bottom:1px solid #E5E7EB;font-size:14px;line-height:1.35;padding:9px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;text-align:center}.jbb small{display:block;opacity:.6;font-size:11px;font-weight:500}.jbb a{background:#2E8B57;color:#FFFFFF;font-weight:800;text-decoration:none;padding:7px 14px;border-radius:999px;white-space:nowrap}.jbf{position:fixed;right:18px;bottom:18px;z-index:40;background:#2E8B57;color:#FFFFFF;font-weight:800;font-size:15px;text-decoration:none;padding:13px 20px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.28);display:flex;align-items:center;gap:8px}@media (max-width:899px){.jbf{right:12px;bottom:78px;font-size:14px;padding:11px 16px}}</style></head>
+<body>
+<div class="jbb"><div><b>Like your new site?</b> I built it for Just a Clip Lawn Care.<small>Demo by JuleBooks. Not the official website yet.</small></div><a href="https://calendly.com/jose-julebooks/walkthrough?hide_gdpr_banner=1&primary_color=2E8B57&email=johnny518gsxr%40gmail.com&a1=Website%20for%20Just%20a%20Clip%20Lawn%20Care" target="_blank" rel="noopener" onclick="return jbOpen(this)">Pick a time for a quick call &rarr;</a></div>
+<div class="season"><b>Lawn Cutting</b> &middot; Call (518) 805-7903</div>
+<div class="topbar"><div class="wrap"><div class="tb-l"><span class="tb-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Colonie, NY</span><a class="tb-i tb-hide" href="mailto:johnny518gsxr@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>johnny518gsxr@gmail.com</a></div><a class="tb-i" href="tel:+15188057903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>(518) 805-7903</a></div></div>
+<header class="hd"><div class="wrap">
+<a class="logo" href="#top" aria-label="Just a Clip Lawn Care home"><b>Just a Clip</b><span>Lawn Care</span></a>
+<nav class="links" aria-label="Main"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></nav>
+<a class="h-call" href="tel:+15188057903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>(518) 805-7903</a>
+</div></header>
+<section class="hero" id="top" style="padding:0"><div class="wrap"><div class="hin">
+<a class="h-tel" href="tel:+15188057903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Call (518) 805-7903</a>
+<p class="motto">Landscaping in Colonie, NY</p>
+<h1>Lawn Cutting <em>in Colonie, NY</em></h1>
+<p class="sub">A project in Glenville: yes, the grass was as tall as my truck. Call (518) 805-7903.</p>
+<div class="ctas"><a class="btn btn-acc" href="#contact">Get a free estimate</a><a class="btn btn-line" href="#services">Our Services</a></div>
+</div></div></section>
+<div class="trust"><div class="wrap"><span>Lawn Cutting</span><span>Fall Cleanups</span><span>[Years in business]</span><span>Call (518) 805-7903</span></div></div>
+<section id="services"><div class="wrap center">
+<span class="eb" style="color:#2E8B57"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E8B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"></path><path d="M2 21c0-3 1.9-5.4 5.1-6"></path></svg>Our Services</span><h2>What <em>we do</em></h2>
+<div class="cards"><article class="card"><img src="https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy">
+<div class="card-b"><h3><a href="lawn-cutting/" style="text-decoration:none">Lawn Cutting</a></h3><span class="ul"></span><a class="more" href="lawn-cutting/">Learn more &rarr;</a></div></article><article class="card"><img src="https://images.unsplash.com/photo-1732381519643-fa3ad2937773?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy">
+<div class="card-b"><h3><a href="fall-cleanups/" style="text-decoration:none">Fall Cleanups</a></h3><span class="ul"></span><a class="more" href="fall-cleanups/">Learn more &rarr;</a></div></article><article class="card"><img src="https://images.unsplash.com/photo-1786550028419-2f6696405f60?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy">
+<div class="card-b"><h3><a href="your-services/" style="text-decoration:none">[Your services]</a></h3><span class="ul"></span><a class="more" href="your-services/">Learn more &rarr;</a></div></article></div>
+
+</div></section>
+<div class="band"><div class="wrap"><div><small>Get in touch</small><h2>Ready to start your project?</h2><p>Call (518) 805-7903 or send a message.</p></div>
+<a class="btn btn-white" href="#contact">Get a free estimate</a></div></div>
+<section class="soft"><div class="wrap center">
+<span class="eb" style="color:#2E8B57"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E8B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"></path><path d="M2 21c0-3 1.9-5.4 5.1-6"></path></svg>Why Just a Clip</span><h2>Why choose <em>Just a Clip</em></h2>
+<div class="advs"><div class="adv"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><h3>Serving Colonie</h3><p>Colonie, Glenville</p></div><div class="adv"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><h3>Call (518) 805-7903</h3><p>johnny518gsxr@gmail.com</p></div><div class="adv"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9Z"></path></svg></span><h3>Lawn Cutting</h3></div><div class="adv"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"></path><path d="M2 21c0-3 1.9-5.4 5.1-6"></path></svg></span><h3>Fall Cleanups</h3></div><div class="adv ph"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"></path></svg></span><h3>[Licensed and insured? Add if true]</h3></div><div class="adv ph"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></span><h3>[Years in business]</h3></div></div>
+</div></section>
+
+<section id="work"><div class="wrap center"><span class="eb" style="color:#2E8B57">From the job site</span><h2>Recent <em>work</em></h2><div class="spots"><div class="spot"><div class="sp-i"><img src="https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"><span>Stock photo</span></div><div><span class="tag">Lawn</span><h3>Lawn Cutting</h3><p>One of last week's projects: a fall clean up.</p></div></div><div class="spot"><div class="sp-i"><img src="https://images.unsplash.com/photo-1732381519643-fa3ad2937773?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"><span>Stock photo</span></div><div><span class="tag">Fall</span><h3>Fall Cleanups</h3><p>Fall Cleanups.</p></div></div><div class="spot"><div class="sp-i"><img src="https://images.unsplash.com/photo-1786550028419-2f6696405f60?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"><span>Stock photo</span></div><div><span class="tag">Work</span><h3>[Recent job]</h3><p>[Your recent work]</p></div></div></div></div></section>
+<section class="soft"><div class="wrap center"><span class="eb" style="color:#2E8B57">How it works</span><h2>Three simple <em>steps</em></h2><div class="steps"><div class="step"><h3>Call or message</h3><p>(518) 805-7903 or johnny518gsxr@gmail.com.</p></div><div class="step"><h3>Tell us the job</h3><p>Lawn cutting, fall cleanups, [your services].</p></div><div class="step"><h3>We get to work</h3><p>Fall Cleanups.</p></div></div></div></section>
+<section class="soft" id="about"><div class="wrap two">
+<div class="photo"><img src="https://images.unsplash.com/photo-1657736508883-0ec9782b0ab4?auto=format&fit=crop&w=1000&q=70" alt="" loading="lazy"></div>
+<div><span class="eb" style="color:#2E8B57"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E8B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"></path><path d="M2 21c0-3 1.9-5.4 5.1-6"></path></svg>About Us</span><h2>About <em>Just a Clip</em></h2><p>Just a Clip Lawn Care, Colonie, NY 12205.</p><p>One of last week&#x27;s projects: a fall clean up.</p><p>Call (518) 805-7903.</p><div style="margin-top:24px"><a class="btn btn-acc" href="#contact">Get a free estimate</a></div></div>
+</div></section>
+<section class="soft" id="faq"><div class="wrap center"><span class="eb" style="color:#2E8B57">Questions</span><h2>Good to <em>know</em></h2><div class="faq"><details><summary>What services do you offer?</summary><p>Lawn cutting, fall cleanups, [your services].</p></details><details><summary>What areas do you serve?</summary><p>Colonie, NY, Glenville, NY.</p></details><details><summary>How do I get an estimate?</summary><p>Call (518) 805-7903 or email johnny518gsxr@gmail.com.</p></details></div></div></section>
+<section id="areas"><div class="wrap center">
+<span class="eb" style="color:#2E8B57"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E8B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"></path><path d="M2 21c0-3 1.9-5.4 5.1-6"></path></svg>Service Areas</span><h2>Proudly serving <em>Colonie</em></h2>
+<ul class="towns"><li class=""><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Colonie, NY</li><li class=""><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Glenville, NY</li><li class="ph"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>[Your other towns]</li></ul>
+<div class="map"><iframe title="Service area map" loading="lazy" src="https://maps.google.com/maps?q=Colonie+NY&z=12&output=embed"></iframe></div>
+</div></section>
+
+<section class="final"><div class="wrap center">
+<h2 class=lt>Are you ready to <em>work with us?</em></h2>
+<p>Call (518) 805-7903 or send a message below.</p>
+<div class="ctas" style="justify-content:center"><a class="btn btn-acc" href="tel:+15188057903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Call (518) 805-7903</a><a class="btn btn-line" href="#contact">Get a free estimate</a></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<span class="eb" style="color:#2E8B57"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E8B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"></path><path d="M2 21c0-3 1.9-5.4 5.1-6"></path></svg>Contact Us</span><h2>Send us a <em>message</em></h2>
+<div class="contact">
+<div class="info">
+<a class="line" href="tel:+15188057903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span><b style="font-size:22px;font-family:Montserrat,sans-serif">(518) 805-7903</b></span></a>
+<a class="line" href="mailto:johnny518gsxr@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg><span style="overflow-wrap:anywhere">johnny518gsxr@gmail.com</span></a>
+<div class="line"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span>Colonie, NY 12205</span></div>
+<a class="line" href="https://www.facebook.com/profile.php?id=61577986735471" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1z"></path></svg><span>Facebook</span></a>
+<div class="hrs"><b style="font-family:Montserrat,sans-serif;font-size:17px">Hours</b><div class="hr"><span>[Days you work]</span><span>[Your hours]</span></div></div>
+</div>
+<form class="qz" aria-label="Free estimate request (demo)">
+<h3>Get a free estimate</h3><div class="bar"><i></i></div>
+<div class="qs on"><b>What do you need?</b><div class="opts"><button type="button" class="opt">Lawn Cutting</button><button type="button" class="opt">Fall Cleanups</button><button type="button" class="opt">[Your services]</button><button type="button" class="opt">Something else</button></div></div>
+<div class="qs"><b>Where is the property?</b><div class="opts"><button type="button" class="opt">Colonie, NY</button><button type="button" class="opt">Glenville, NY</button><button type="button" class="opt">Another town</button></div><div class="nav"><button type="button" class="back">&larr; Back</button></div></div>
+<div class="qs"><b>How can we reach you?</b>
+<label>Name<input type="text" autocomplete="name" required></label>
+<label>Phone<input type="tel" autocomplete="tel" required></label>
+<label>Email<input type="email" autocomplete="email"></label>
+<label>Anything else?<textarea rows="3"></textarea></label>
+<div class="nav"><button class="btn btn-acc" type="submit">Send request</button><button type="button" class="back">&larr; Back</button></div>
+<span style="font-size:12px;color:#6B7280">Demo form. Requests are not sent.</span></div>
+</form></div></div></section>
+<footer><div class="wrap"><div class="cols">
+<div><b>Just a Clip Lawn Care</b><div class="fm">Landscaping in Colonie, NY</div></div>
+<div><h4>Quick Links</h4><a href="#services">Services</a><a href="#about">About</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+15188057903">(518) 805-7903</a><a href="mailto:johnny518gsxr@gmail.com">johnny518gsxr@gmail.com</a><span>Colonie, NY 12205</span><a href="https://www.facebook.com/profile.php?id=61577986735471" target="_blank" rel="noopener">Facebook</a></div>
+</div><div class="credit">&copy; Just a Clip Lawn Care &middot; Stock photos from Unsplash</div></div></footer>
+<div class="callbar"><a class="btn btn-acc" href="tel:+15188057903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Call</a><a class="btn btn-acc" style="background:#14261B;color:#FFFFFF" href="#contact">Message</a></div>
+<script>
+(function(){var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12}):null;
+document.querySelectorAll('section .wrap > *:not(.hin), .card, .adv, .step, .spot, .prow').forEach(function(el){el.classList.add('rv');io?io.observe(el):el.classList.add('in')});
+document.querySelectorAll('.qz').forEach(function(f){var st=f.querySelectorAll('.qs'),bar=f.querySelector('.bar i'),i=0;function go(n){i=n;st.forEach(function(s,k){s.classList.toggle('on',k==i)});bar.style.width=((i+1)/st.length*100)+'%'}
+f.querySelectorAll('.opt').forEach(function(o){o.addEventListener('click',function(){o.parentNode.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel')});o.classList.add('sel');setTimeout(function(){go(Math.min(i+1,st.length-1))},180)})});
+f.querySelectorAll('.back').forEach(function(b){b.addEventListener('click',function(){go(Math.max(i-1,0))})});
+f.addEventListener('submit',function(ev){ev.preventDefault();f.innerHTML='<div class="done"><b>Thanks! This is a demo.</b>On the live site, your request goes straight to the owner\'s phone and email.</div>'})})})();
+</script><a class="jbf" href="https://calendly.com/jose-julebooks/walkthrough?hide_gdpr_banner=1&primary_color=2E8B57&email=johnny518gsxr%40gmail.com&a1=Website%20for%20Just%20a%20Clip%20Lawn%20Care" target="_blank" rel="noopener" onclick="return jbOpen(this)">&#128197; Book a 15-min call</a><link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"><script src="https://assets.calendly.com/assets/external/widget.js" async></script><script>function jbOpen(a){if(window.Calendly){Calendly.initPopupWidget({url:a.href});return false}return true}</script></body>
+</html>
