@@ -1,0 +1,1 @@
+function fit(){document.querySelectorAll(".scr").forEach(function(b){var f=b.querySelector("iframe");f.style.transform="scale("+(b.clientWidth/f.offsetWidth)+")"})}addEventListener("resize",fit);fit();

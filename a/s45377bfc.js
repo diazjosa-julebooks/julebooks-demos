@@ -1,0 +1,1 @@
+function jbOpen(a){if(window.Calendly){Calendly.initPopupWidget({url:a.href});return false}return true}
